@@ -1,0 +1,30 @@
+name: Problème avec Silhouette / Silhouette bug
+description: Quelque chose ne marche pas dans Silhouette. / Something doesn't work in Silhouette.
+title: "[Silhouette] "
+labels: ["silhouette", "bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Merci de prendre le temps de signaler ce problème. Tu peux écrire en français ou en anglais.
+        Thanks for reporting this problem. You can write in French or English.
+  - type: textarea
+    id: what
+    attributes:
+      label: Que s'est-il passé ? / What happened?
+      description: Ce que tu as fait, ce que tu attendais, ce qui s'est passé à la place. / What you did, what you expected, what happened instead.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version de Silhouette / Silhouette version
+      placeholder: "0.0.0"
+    validations:
+      required: true
+  - type: textarea
+    id: report
+    attributes:
+      label: Rapport / Report
+      description: "Les lignes de Silhouette dans le journal de Dalamud (/xllog), si tu les as. / Silhouette's lines from the Dalamud log (/xllog), if you have them."
+      render: text
