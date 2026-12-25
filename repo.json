@@ -47,7 +47,7 @@
     "Author":  "Auri",
     "Name":  "Portail",
     "InternalName":  "Portail",
-    "AssemblyVersion":  "0.26.0.0",
+    "AssemblyVersion":  "0.26.1.0",
     "Punchline":  "Use your plugins in your browser.",
     "Description":  "Open the windows of your plugins in a WebGL 2 browser on this computer, or on another device of your local network if you allow it, apart from those in the game. Plugins can bring their own windows and buttons. For the others, choose the windows to show from the page.",
     "ApplicableVersion":  "any",
@@ -63,7 +63,7 @@
     "DownloadLinkInstall":  "https://raw.githubusercontent.com/AuriLumi/dalamud-plugins/main/plugins/Portail/latest.zip",
     "DownloadLinkUpdate":  "https://raw.githubusercontent.com/AuriLumi/dalamud-plugins/main/plugins/Portail/latest.zip",
     "DownloadLinkTesting":  "https://raw.githubusercontent.com/AuriLumi/dalamud-plugins/main/plugins/Portail/latest.zip",
-    "LastUpdate":  "1798152782",
+    "LastUpdate":  "1798162009",
     "IconUrl":  "https://raw.githubusercontent.com/AuriLumi/dalamud-plugins/main/plugins/Portail/icon.png"
 },
 {
