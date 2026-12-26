@@ -71,7 +71,7 @@
     "Author":  "Auri",
     "Name":  "Silhouette",
     "InternalName":  "Silhouette",
-    "AssemblyVersion":  "0.1.2.0",
+    "AssemblyVersion":  "0.1.3.0",
     "Punchline":  "See and select your current pose variation.",
     "Description":  "Click the number to select a pose variation. Drag to move the widget. Use /silhouette to hide or show it.",
     "ApplicableVersion":  "any",
@@ -86,7 +86,8 @@
     "DownloadLinkInstall":  "https://raw.githubusercontent.com/AuriLumi/dalamud-plugins/main/plugins/Silhouette/latest.zip",
     "DownloadLinkUpdate":  "https://raw.githubusercontent.com/AuriLumi/dalamud-plugins/main/plugins/Silhouette/latest.zip",
     "DownloadLinkTesting":  "https://raw.githubusercontent.com/AuriLumi/dalamud-plugins/main/plugins/Silhouette/latest.zip",
-    "LastUpdate":  "1798148824",
+    "LastUpdate":  "1798310078",
+    "Changelog":  "- The widget is now a regular Dalamud window. A plugin that shows windows outside of the game, such as in a browser page, can treat it like any other: it can be moved there without moving the one in the game, and comes back by itself after a fight or a loading screen.",
     "IconUrl":  "https://raw.githubusercontent.com/AuriLumi/dalamud-plugins/main/plugins/Silhouette/icon.png"
 }
 ]
