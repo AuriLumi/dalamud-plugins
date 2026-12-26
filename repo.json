@@ -47,7 +47,7 @@
     "Author":  "Auri",
     "Name":  "Portail",
     "InternalName":  "Portail",
-    "AssemblyVersion":  "0.28.0.0",
+    "AssemblyVersion":  "0.31.1.0",
     "Punchline":  "Use your plugins in your browser.",
     "Description":  "Open the windows of your plugins in a WebGL 2 browser on this computer, or on another device of your local network if you allow it, apart from those in the game. Plugins can bring their own windows and buttons. For the others, choose the windows to show from the page.",
     "ApplicableVersion":  "any",
@@ -63,7 +63,8 @@
     "DownloadLinkInstall":  "https://raw.githubusercontent.com/AuriLumi/dalamud-plugins/main/plugins/Portail/latest.zip",
     "DownloadLinkUpdate":  "https://raw.githubusercontent.com/AuriLumi/dalamud-plugins/main/plugins/Portail/latest.zip",
     "DownloadLinkTesting":  "https://raw.githubusercontent.com/AuriLumi/dalamud-plugins/main/plugins/Portail/latest.zip",
-    "LastUpdate":  "1798231811",
+    "LastUpdate":  "1798310062",
+    "Changelog":  "0.31.1\n- A small window dropped entirely under the dock or the side panel moves out next to it, so that you can still grab it.\n- When the dock or the side panel comes over a small widget that has no title bar, the widget now moves aside like the other windows.\n\n0.31.0\n- Plugins that make their window the first time you open them can now be chosen before that. Their button opens them straight in the page, without showing them in the game first.\n- Some plugins draw windows next to those that Dalamud knows. A new entry with the plugin\u0027s name, in its list of windows, gives them a button too. It is off until you turn on its button.\n\n0.30.0\n- Many plugins that could not be chosen now can: those that draw their windows in their own way, without Dalamud\u0027s window system. Each has a single button for the whole plugin.\n- They have the options of the other windows: Separate, Follow the game or One place. Closing their window in the game also closes it in the page.\n\n0.29.0\n- Plugins panel: type a plugin\u0027s name as soon as it opens, without clicking the search field first. On a touch screen, tap the field, so that the keyboard does not open by itself.\n- Plugins panel: after a search, the list is complete again the next time you open it.",
     "IconUrl":  "https://raw.githubusercontent.com/AuriLumi/dalamud-plugins/main/plugins/Portail/icon.png"
 },
 {
