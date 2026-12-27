@@ -54,7 +54,7 @@
     "Author":  "Auri",
     "Name":  "Portail",
     "InternalName":  "Portail",
-    "AssemblyVersion":  "0.31.1.0",
+    "AssemblyVersion":  "0.33.1.0",
     "Punchline":  "Use your plugins in your browser.",
     "Description":  "Open the windows of your plugins in a WebGL 2 browser on this computer, or on another device of your local network if you allow it, apart from those in the game. Plugins can bring their own windows and buttons. For the others, choose the windows to show from the page.",
     "ApplicableVersion":  "any",
@@ -64,14 +64,15 @@
     "Tags":  [
                  "browser",
                  "web",
-                 "windows",
-                 "UI"
+                 "window",
+                 "ui",
+                 "utility"
              ],
     "DownloadLinkInstall":  "https://raw.githubusercontent.com/AuriLumi/dalamud-plugins/main/plugins/Portail/latest.zip",
     "DownloadLinkUpdate":  "https://raw.githubusercontent.com/AuriLumi/dalamud-plugins/main/plugins/Portail/latest.zip",
     "DownloadLinkTesting":  "https://raw.githubusercontent.com/AuriLumi/dalamud-plugins/main/plugins/Portail/latest.zip",
-    "LastUpdate":  "1798310062",
-    "Changelog":  "0.31.1\n- A small window dropped entirely under the dock or the side panel moves out next to it, so that you can still grab it.\n- When the dock or the side panel comes over a small widget that has no title bar, the widget now moves aside like the other windows.\n\n0.31.0\n- Plugins that make their window the first time you open them can now be chosen before that. Their button opens them straight in the page, without showing them in the game first.\n- Some plugins draw windows next to those that Dalamud knows. A new entry with the plugin\u0027s name, in its list of windows, gives them a button too. It is off until you turn on its button.\n\n0.30.0\n- Many plugins that could not be chosen now can: those that draw their windows in their own way, without Dalamud\u0027s window system. Each has a single button for the whole plugin.\n- They have the options of the other windows: Separate, Follow the game or One place. Closing their window in the game also closes it in the page.\n\n0.29.0\n- Plugins panel: type a plugin\u0027s name as soon as it opens, without clicking the search field first. On a touch screen, tap the field, so that the keyboard does not open by itself.\n- Plugins panel: after a search, the list is complete again the next time you open it.",
+    "LastUpdate":  "1798397004",
+    "Changelog":  "0.33.1\n- Plugin installer: searching for \"utility\" now finds Portail too.\n\n0.33.0\n- The dock can have folders. Drop a button on the middle of another one, or on \"New folder\" at the top of the page while you drag it, then type a name.\n- Click a folder to see its buttons beside it, and right-click it to rename it. Drag a button out to take it back, or drag the folder onto \"Undo the folder\". Each desktop has its own folders, and they are in the side panel too.\n- When the dock is full, its icons fade at the end where there are others, with an arrow to go to them.\n- A button dropped just before its own place in the dock stays there, instead of going to the end.\n\n0.32.0\n- The page can be open in several browsers and devices at once, up to eight, and they all show the same thing.\n- One page, on the computer, gives its size and its layout. The others show its picture, smaller or larger, and you can click or touch them directly.\n- To give another page its own size and layout, press \"Fit to this screen\" in its dock or panel.\n- When you close or hide the main page, another one takes over with its own layout.\n- On another device, the page now opens much faster on a slow network.\n\n0.31.3\n- Scrolling in the page while the game is busy, on a loading screen for example, no longer closes the page.\n- When the game stays busy too long and the page has to close, it now comes back by itself, if your browser is remembered or on a paired device.\n- A plugin that fails no longer keeps the others out of the page.\n- An icon that could not be read at first now appears a little later, instead of staying empty.\n- Prevents a possible game crash when a plugin removes an image that it has just drawn.\n- If the file of your choices for a plugin becomes unreadable, it is kept aside instead of being overwritten.\n- A Chinese, Japanese or Korean character is no longer distorted now and then.\n\n0.31.2\n- A window set to Hide in the game no longer appears in the game when you close it in the page, if it was only visible in the page: for example when its plugin had opened it by itself.",
     "IconUrl":  "https://raw.githubusercontent.com/AuriLumi/dalamud-plugins/main/plugins/Portail/icon.png"
 },
 {
