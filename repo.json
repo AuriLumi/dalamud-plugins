@@ -3,7 +3,7 @@
     "Author":  "Auri",
     "Name":  "Prisme",
     "InternalName":  "Prisme",
-    "AssemblyVersion":  "2.13.5.0",
+    "AssemblyVersion":  "2.15.0.0",
     "Punchline":  "Organize your Penumbra mods into views, without copying them.",
     "Description":  "Organize your Penumbra mods into views linked to collections, adjust them and equip what they change, without copying any mod. Requires Penumbra.",
     "ApplicableVersion":  "any",
@@ -20,8 +20,8 @@
     "DownloadLinkInstall":  "https://raw.githubusercontent.com/AuriLumi/dalamud-plugins/main/plugins/Prisme/latest.zip",
     "DownloadLinkUpdate":  "https://raw.githubusercontent.com/AuriLumi/dalamud-plugins/main/plugins/Prisme/latest.zip",
     "DownloadLinkTesting":  "https://raw.githubusercontent.com/AuriLumi/dalamud-plugins/main/plugins/Prisme/latest.zip",
-    "LastUpdate":  "1798396974",
-    "Changelog":  "- Plugin installer: searching for \"glamour\" or \"outfit\" now finds Prisme too.",
+    "LastUpdate":  "1798650718",
+    "Changelog":  "2.15.0\n- Character window: a dye\u0027s palette has a new \"Colors\" page. One swatch per color of the piece: click it to change it, set its shine or make it glow in the dark. Hover over a swatch to see its zone light up on your character.\n- \"More\" opens the fine settings (metal, sheen, reflections), \"Separate\" changes the zones of one color one by one, and \"Original colors\" puts everything back. Colors can be undone like the rest; they go away when you change the piece or its dye.\n- A piece whose colors were changed has a dot in quarters under those of its dyes: a click opens its colors, a right click puts the original ones back.\n- An outfit keeps the colors of its pieces: set them in its palette while you wear it or try it on the 3D preview. It puts them on when you apply it, and gives yours back when you take it off.\n- The 3D preview shows changed colors, and you can try others on it before applying them.\n- \"Keep equipment on class change\" also keeps the colors chosen in Prisme.\n- Undoing an outfit also works when Glamourer takes one of its pieces off for a moment, with \"Keep equipment on class change\" ticked.\n- Undoing a Glamourer design also puts the previous colors back.\n- Dye dots tell their clicks when hovered. A middle click on them no longer puts the game\u0027s piece back: only the cell does.\n\n2.14.1\n- The log now has its own window, like the settings: the Log button opens and closes it, and it stays open without the main window. The Detach and Reattach buttons are gone.\n\n2.14.0\n- Browser page: Portail now lists all of Prisme\u0027s windows, with the same buttons and options as those of any other plugin. Its \"Prisme widget\" button is gone: choose once the windows that get a button, in Portail\u0027s Plugins panel.\n- A window collapsed in the browser page is no longer collapsed in the game, and the other way around.",
     "IconUrl":  "https://raw.githubusercontent.com/AuriLumi/dalamud-plugins/main/plugins/Prisme/icon.png"
 },
 {
