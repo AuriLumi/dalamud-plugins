@@ -79,7 +79,7 @@
     "Author":  "Auri",
     "Name":  "Silhouette",
     "InternalName":  "Silhouette",
-    "AssemblyVersion":  "0.1.4.0",
+    "AssemblyVersion":  "0.2.0.0",
     "Punchline":  "See and select your current pose variation.",
     "Description":  "Click the number to select a pose variation. Drag to move the widget. Use /silhouette to hide or show it.",
     "ApplicableVersion":  "any",
@@ -95,8 +95,8 @@
     "DownloadLinkInstall":  "https://raw.githubusercontent.com/AuriLumi/dalamud-plugins/main/plugins/Silhouette/latest.zip",
     "DownloadLinkUpdate":  "https://raw.githubusercontent.com/AuriLumi/dalamud-plugins/main/plugins/Silhouette/latest.zip",
     "DownloadLinkTesting":  "https://raw.githubusercontent.com/AuriLumi/dalamud-plugins/main/plugins/Silhouette/latest.zip",
-    "LastUpdate":  "1798397019",
-    "Changelog":  "- The settings button in the plugin installer opens the widget\u0027s panel on its settings, and shows the widget again if you had hidden it.",
+    "LastUpdate":  "1798823243",
+    "Changelog":  "0.2.0\n- New slider in the widget\u0027s settings: how long your character stands still before taking the chosen pose again. It changes the game\u0027s own setting, which each character keeps.\n\n0.1.5\n- Choosing a pose now goes straight to it, instead of showing every pose in between.",
     "IconUrl":  "https://raw.githubusercontent.com/AuriLumi/dalamud-plugins/main/plugins/Silhouette/icon.png"
 }
 ]
