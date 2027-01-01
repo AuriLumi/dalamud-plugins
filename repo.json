@@ -28,7 +28,7 @@
     "Author":  "Auri",
     "Name":  "Cabine",
     "InternalName":  "Cabine",
-    "AssemblyVersion":  "0.17.2.0",
+    "AssemblyVersion":  "0.17.3.0",
     "Punchline":  "A fitting room: try Penumbra mods on a 3D copy of your character, without changing it.",
     "Description":  "A fitting room for your character: a 3D copy shows Penumbra mods, items, dyes, emotes and minions on it. Your character doesn\u0027t change and other players see nothing. Requires Penumbra and an empty collection named _cabine.",
     "ApplicableVersion":  "any",
@@ -46,8 +46,8 @@
     "DownloadLinkInstall":  "https://raw.githubusercontent.com/AuriLumi/dalamud-plugins/main/plugins/Cabine/latest.zip",
     "DownloadLinkUpdate":  "https://raw.githubusercontent.com/AuriLumi/dalamud-plugins/main/plugins/Cabine/latest.zip",
     "DownloadLinkTesting":  "https://raw.githubusercontent.com/AuriLumi/dalamud-plugins/main/plugins/Cabine/latest.zip",
-    "LastUpdate":  "1798396989",
-    "Changelog":  "- The settings button in the plugin installer opens the fitting room on its Settings tab.\n- Plugin installer: searching for \"glamour\" or \"outfit\" now finds Cabine too.",
+    "LastUpdate":  "1798823199",
+    "Changelog":  "- When you zoom in, your character keeps the same proportions as in game. Up close, the face looked thinner.",
     "IconUrl":  "https://raw.githubusercontent.com/AuriLumi/dalamud-plugins/main/plugins/Cabine/icon.png"
 },
 {
