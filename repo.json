@@ -54,7 +54,7 @@
     "Author":  "Auri",
     "Name":  "Portail",
     "InternalName":  "Portail",
-    "AssemblyVersion":  "0.34.2.0",
+    "AssemblyVersion":  "0.34.3.0",
     "Punchline":  "Use your plugins in your browser.",
     "Description":  "Open the windows of your plugins in a WebGL 2 browser on this computer, or on another device of your local network if you allow it, apart from those in the game. Plugins can bring their own windows and buttons. For the others, choose the windows to show from the page.",
     "ApplicableVersion":  "any",
@@ -71,8 +71,8 @@
     "DownloadLinkInstall":  "https://raw.githubusercontent.com/AuriLumi/dalamud-plugins/main/plugins/Portail/latest.zip",
     "DownloadLinkUpdate":  "https://raw.githubusercontent.com/AuriLumi/dalamud-plugins/main/plugins/Portail/latest.zip",
     "DownloadLinkTesting":  "https://raw.githubusercontent.com/AuriLumi/dalamud-plugins/main/plugins/Portail/latest.zip",
-    "LastUpdate":  "1798650796",
-    "Changelog":  "0.34.2\n- Game screen: the mouse pointer now moves as smoothly as the picture, up to 30 or 60 times per second instead of about 10.\n\n0.34.1\n- A plugin updated or reloaded while the page is open is looked at again: its windows are listed even if its former version drew in the page by itself.\n\n0.34.0\n- Each open page now has its own size, plugins, desktops, dock and window positions, on the computer and on your devices. What you do on one no longer changes the others. This replaces \"Fit to this screen\".\n- A new device or a second page starts with an empty dock: choose its plugins in the Plugins panel. The options of a window are the same on every page.\n- A plugin is on one page at a time: click its button where you want it, and it comes there with its open windows. When you hide or close its page, it goes to the one you can see, then comes back.\n- With more than one page, a new choice for each plugin in the Plugins panel: \"On several pages at a time\". It is off at first, as many plugins shake, miss clicks or repeat a sound when they are on two screens.\n- \"One place\" means the page or the game, never both.\n- A page finds its desktops again when you reload it or open it later. Your current layouts are kept, for the computer and for your devices.\n- With more than one page, a new button in the dock tells which screen this page shows. Use it to swap with another page, or to give a screen a name.\n\n0.33.4\n- Game screen: the mouse pointer now shows on the picture in the page, with the shape it has in the game. It is not there while the game hides it, or while your mouse is over another window than the game.\n\n0.33.3\n- The Plugins panel no longer says \"No window to show\" for plugins that make their windows only once your character is logged in, such as Player Sync. It looks at them again each time you open it.\n\n0.33.2\n- Pressing Enter in the page opens the text field of a chat plugin shown there, as it does in the game. If the page does not react, press Enter once in the game while the chat is only in the page: Portail then knows it.",
+    "LastUpdate":  "1798823221",
+    "Changelog":  "- The gear in the dock now opens Portail\u0027s settings on the desktop you are on, instead of taking you to the one where they were left open.",
     "IconUrl":  "https://raw.githubusercontent.com/AuriLumi/dalamud-plugins/main/plugins/Portail/icon.png"
 },
 {
